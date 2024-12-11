@@ -1,0 +1,21 @@
+### I plan to add a variation of sonic devises from the hit sci-fi show doctor who and other popular doctor who media, here is that list (it may drastically change each update)
+
+- war
+- 9th, 10th doctor (yellow and silver)
+- 11th doctor
+- 12th doctor
+- 13th doctor
+- 14th doctor
+- 15th doctor (all colors; blue, yellow, red, pink (use mc dyes))
+- sonic shades
+- sonic troule
+- sonic cane
+- sonic lance
+- romanas sonic
+- lazer screwdriver
+- sonic pen
+- amy ponds sonic
+- sonic lipstick
+- rivers sonic
+- screwdriver
+- vanilla sonics (blaze rod, redstone torch)
